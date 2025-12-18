@@ -1,0 +1,17 @@
+{
+  "reminder_time": "11:00",
+  "weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "reminder_message_template": "📢 【每日Link更新提醒】\n📅 日期：{{date}} {{weekday}}\n⏰ 当前时间：{{current_time}}\n🔗 更新链接：{{link_url}}\n⚠️ 截止时间：{{deadline}}\n📝 请及时更新Link信息，确保团队数据同步",
+  "link_url": "http://example.com/update_link",
+  "notification_channel": "feishu",
+  "feishu_app_id": "cli_a78c2d3b86123456",
+  "feishu_app_secret": "X8aQvB1zY9cD2eF3gH4iJ5kL6mN7oP8qR",
+  "feishu_webhook_url": "https://open.feishu.cn/open-apis/bot/v2/hook/abc123def456",
+  "feishu_receiver": "all"
+}
